@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,wght@0,400;0,600;1,400&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --amber:   #F5A623;
+  --pink:    #E8317A;
+  --purple:  #7B4FD4;
+  --cyan:    #00BCD4;
+  --green:   #4CAF50;
+  --ink:     #1A1A1A;
+  --bg:      #FFFEF7;
+  --surface: #FFF9E6;
+  --border:  3px solid #1A1A1A;
+  --shadow:  6px 6px 0 #1A1A1A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: 'Archivo Black', sans-serif;
+  line-height: 1.05;
+}
